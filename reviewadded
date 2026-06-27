@@ -1,0 +1,2 @@
+$ curl -s -X PUT -b "connect.sid=s%3A..." "http://localhost:5000/review/1?review=Great%20Book"
+{"message":"Review added/updated successfully","reviews":{"testuser":"Great Book"}}
